@@ -1,0 +1,5 @@
+node_modules/
+/backend-laravel/vendor/
+/backend-laravel/.env
+/backend-laravel/bootstrap/cache/*
+/backend-laravel/storage/framework/views/*
